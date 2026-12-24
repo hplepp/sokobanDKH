@@ -2,15 +2,9 @@ namespace Sokoban
 {
     partial class FormMenu
     {
-        /// <summary>
-        ///  Required designer variable.
-        /// </summary>
+
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        ///  Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,10 +16,6 @@ namespace Sokoban
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        ///  Required method for Designer support - do not modify
-        ///  the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             labelTitle = new Label();
@@ -34,9 +24,7 @@ namespace Sokoban
             buttonQuit = new Button();
             buttonRcrd = new Button();
             SuspendLayout();
-            // 
-            // labelTitle
-            // 
+
             labelTitle.Dock = DockStyle.Top;
             labelTitle.Font = new Font("Segoe UI Semibold", 28.2F, FontStyle.Bold, GraphicsUnit.Point, 204);
             labelTitle.Location = new Point(0, 0);
@@ -46,9 +34,7 @@ namespace Sokoban
             labelTitle.TabIndex = 0;
             labelTitle.Text = "Сокобан";
             labelTitle.TextAlign = ContentAlignment.TopCenter;
-            // 
-            // comboBoxLevelSelect
-            // 
+
             comboBoxLevelSelect.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBoxLevelSelect.FormattingEnabled = true;
             comboBoxLevelSelect.Items.AddRange(new object[] { "Уровень 1", "Уровень 2", "Уровень 3", "Уровень 4", "Уровень 5" });
@@ -57,9 +43,7 @@ namespace Sokoban
             comboBoxLevelSelect.Size = new Size(151, 36);
             comboBoxLevelSelect.TabIndex = 1;
             comboBoxLevelSelect.SelectedIndexChanged += comboBoxLevelSelect_SelectedIndexChanged;
-            // 
-            // buttonPlay
-            // 
+
             buttonPlay.Location = new Point(170, 154);
             buttonPlay.Name = "buttonPlay";
             buttonPlay.Size = new Size(126, 67);
@@ -67,27 +51,21 @@ namespace Sokoban
             buttonPlay.Text = "Играть";
             buttonPlay.UseVisualStyleBackColor = true;
             buttonPlay.Click += buttonPlay_Click;
-            // 
-            // buttonQuit
-            // 
+
             buttonQuit.Location = new Point(170, 325);
             buttonQuit.Name = "buttonQuit";
             buttonQuit.Size = new Size(126, 67);
             buttonQuit.TabIndex = 3;
             buttonQuit.Text = "Выйти";
             buttonQuit.UseVisualStyleBackColor = true;
-            // 
-            // buttonRcrd
-            // 
+
             buttonRcrd.Location = new Point(170, 239);
             buttonRcrd.Name = "buttonRcrd";
             buttonRcrd.Size = new Size(126, 67);
             buttonRcrd.TabIndex = 4;
             buttonRcrd.Text = "Рекорды";
             buttonRcrd.UseVisualStyleBackColor = true;
-            // 
-            // FormMenu
-            // 
+
             AutoScaleDimensions = new SizeF(11F, 28F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(462, 493);

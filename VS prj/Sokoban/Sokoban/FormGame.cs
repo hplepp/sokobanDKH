@@ -6,7 +6,7 @@ namespace Sokoban
 {
     public partial class FormGame : Form
     {
-        // коды клеток
+
         private const int Floor = 0;
         private const int Wall = 1;
         private const int Target = 2;
@@ -15,7 +15,6 @@ namespace Sokoban
         private const int BoxOnTarget = 5;
         private const int PlayerOnTarget = 6;
 
-        // map[строка, столбец] = map[y, x]
         private int[,] map = new int[0, 0];
         private Image[] tiles = new Image[7];
         private int px;
@@ -41,7 +40,6 @@ namespace Sokoban
             LoadLevel(level);
         }
 
-        // читает нужный уровень из levels.txt
         private void LoadLevel(int number)
         {
             level = number;
@@ -56,7 +54,6 @@ namespace Sokoban
 
             string[] all = File.ReadAllLines(path);
 
-            // делим файл на уровни по пустым строкам
             List<List<string>> levels = new List<List<string>>();
             List<string> lines = new List<string>();
 
@@ -119,7 +116,6 @@ namespace Sokoban
             Text = "Сокобан — уровень " + level;
         }
 
-        // нарезает лист спрайтов sprites.png на плитки 50x50
         private void LoadTiles()
         {
             string path = Path.Combine(Application.StartupPath, "sprites.png");
@@ -147,7 +143,6 @@ namespace Sokoban
             return sheet.Clone(rect, sheet.PixelFormat);
         }
 
-        // строит поле в DataGridView по размеру уровня
         private void BuildField()
         {
             dataGridViewField.Columns.Clear();
@@ -167,7 +162,6 @@ namespace Sokoban
             dataGridViewField.Size = new Size(w * 50, h * 50);
         }
 
-        // ставит в клетки картинки по кодам
         private void DrawField()
         {
             for (int y = 0; y < h; y++)
@@ -196,7 +190,6 @@ namespace Sokoban
             TryMove(dx, dy);
         }
 
-        // шаг игрока на клетку (dx, dy); ящик впереди толкается, если за ним свободно
         private void TryMove(int dx, int dy)
         {
             int nx = px + dx;
@@ -205,7 +198,6 @@ namespace Sokoban
             if (nx < 0 || ny < 0 || nx >= w || ny >= h) return;
             if (map[ny, nx] == Wall) return;
 
-            // если впереди ящик — пробуем толкнуть
             if (map[ny, nx] == Box || map[ny, nx] == BoxOnTarget)
             {
                 int bx = nx + dx;
