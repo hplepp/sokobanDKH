@@ -66,6 +66,7 @@ namespace Sokoban
             buttonPlay.TabIndex = 2;
             buttonPlay.Text = "Играть";
             buttonPlay.UseVisualStyleBackColor = true;
+            buttonPlay.Click += buttonPlay_Click;
             // 
             // buttonQuit
             // 

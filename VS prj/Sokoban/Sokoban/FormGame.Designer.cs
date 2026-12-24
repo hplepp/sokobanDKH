@@ -146,7 +146,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(542, 613);
+            ClientSize = new Size(542, 548);
             Controls.Add(dataGridViewField);
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MinimizeBox = false;

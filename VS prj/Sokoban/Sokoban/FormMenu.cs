@@ -13,6 +13,13 @@ namespace Sokoban
 
         }
 
+        private void buttonPlay_Click(object? sender, EventArgs e)
+        {
+            int level = comboBoxLevelSelect.SelectedIndex + 1;
+            FormGame game = new FormGame(level);
+            game.Show();
+        }
+
         private void FormMenu_Load(object sender, EventArgs e)
         {
 
